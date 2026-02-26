@@ -1,0 +1,11 @@
+{
+  "XO  X O X|to=O|root=X": 0.5,
+  "XO  X OX |to=O|root=X": 0.5,
+  "XO  X OXO|to=X|root=X": 0.5,
+  "XO  XXO  |to=O|root=X": 0.5,
+  "XO  XXO O|to=X|root=X": 0.5,
+  "XO XX O  |to=O|root=X": 0.5,
+  "XO XX OO |to=X|root=X": 0.5,
+  "XOX X O  |to=O|root=X": 0.5,
+  "XOX X OO |to=X|root=X": 0.5
+}
